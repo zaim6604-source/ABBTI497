@@ -10,7 +10,7 @@ import Testimonials from './components/Testimonials'
 import Gallery from './components/Gallery'
 import CtaBand from './components/CTABand'
 import Contact from './components/Contact'
-import Faq from './components/FAQ'
+import Faq from './components/Faq'
 import Footer from './components/Footer'
 import QuickApply from './components/QuickApply'
 
